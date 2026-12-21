@@ -1,1 +1,1 @@
-Проект "сложно сосредоточиться"
+https://github.com/tturrbbo/slozhno-sosredotochitsya-ad
